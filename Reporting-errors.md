@@ -11,9 +11,7 @@ assumption rather than a distant caveat — and cite a specific version ([How to
 version you used will not later be superseded.
 
 **Reporting needs a GitHub account.** Corrections go through the repository's issue
-tracker, and GitHub requires an account to post one. Accounts are free, but if you would
-rather not create one, write to the Institute of Historical Research instead, using the
-project page linked below, and say that it concerns the London Customs Accounts data.
+tracker, and GitHub requires an account to post one.
 
 **Open an issue** on the repository:
 <https://github.com/ihr-digital/london-customs-accounts-1380-1560/issues>
@@ -28,5 +26,3 @@ Please include, where you can:
 - for a commodity, the glossary concept key (`orange`), and for a person, the name as
   it appears.
 
-Broader enquiries about the project go to the Institute of Historical Research via the
-[project page](https://www.history.ac.uk/research/centre-history-people-place-community/unlocking-upcycled-medieval-data).
